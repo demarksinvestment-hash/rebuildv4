@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STYL Live Sync Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="admin-screen">
+    <section class="admin-shell">
+      <section class="admin-card">
+        <h1>STYL Live Sync Admin</h1>
+        <div class="mini-help">This is the true live sync version. Save from your phone and the tablet updates instantly through Firebase.</div>
+        <div class="step-box" id="liveStatus" style="margin-top:12px;">Waiting for Firebase connection...</div>
+        <div class="admin-grid" style="margin-top:16px;">
+          <div class="admin-field"><label>Client Name</label><input id="guestName" value="Ashley" /></div>
+          <div class="admin-field"><label>Trip</label><input id="trip" value="DFW Airport Pickup" /></div>
+          <div class="admin-field"><label>Music Mode</label>
+            <select id="mode">
+              <option value="executive">Executive</option>
+              <option value="vibe">Vibe</option>
+              <option value="party">Party</option>
+            </select>
+          </div>
+          <div class="admin-field"><label>Sports Mode</label>
+            <select id="sportsMode">
+              <option value="network">Sports Network</option>
+              <option value="talk">Sports Talk</option>
+              <option value="highlights">Highlights</option>
+            </select>
+          </div>
+          <div class="admin-field"><label>Chauffeur Name</label><input id="chauffeurName" value="Ayo" /></div>
+          <div class="admin-field"><label>Vehicle</label><input id="vehicleName" value="Chevrolet Suburban" /></div>
+          <div class="admin-field full"><label>Welcome Note</label><textarea id="welcomeNote" rows="3">Your STYL luxury experience is ready.</textarea></div>
+          <div class="admin-field full"><label>Booking URL</label><input id="bookingUrl" value="https://stylblackcar.com/" /></div>
+          <div class="admin-field full"><label>Dashboard Base URL (optional)</label><input id="dashboardBaseUrl" placeholder="https://yourusername.github.io/styl-dashboard/live.html" /></div>
+        </div>
+
+        <div class="admin-actions">
+          <button class="admin-btn" id="saveLiveBtn" type="button">Save Live Profile</button>
+          <button class="admin-btn" id="copyLinkBtn" type="button">Copy Profile Link</button>
+          <button class="admin-btn" id="openLinkBtn" type="button">Open Client Link</button>
+        </div>
+      </section>
+
+      <section class="preview-card">
+        <h2>Live Preview</h2>
+        <div class="preview-box">
+          <div><strong>Greeting</strong></div>
+          <div id="previewGreeting"></div>
+          <div><strong>Client Profile Link</strong></div>
+          <div class="link-box" id="profileLink"></div>
+          <div><strong>QR Preview</strong></div>
+          <div class="qr-preview"><img id="qrPreview" alt="Client profile QR preview" /></div>
+          <div><strong>Live Payload</strong></div>
+          <pre class="code-box" id="jsonOutput"></pre>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="admin-firebase.js"></script>
+</body>
+</html>

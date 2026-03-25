@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STYL Live Sync Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="welcomeSplash" class="welcome-splash" aria-hidden="true">
+    <div class="splash-inner">
+      <div class="splash-kicker">WELCOME TO</div>
+      <div class="splash-brand">STYL</div>
+      <div class="splash-sub">BLACK CAR SERVICE</div>
+      <div class="splash-tag">Ride in Style. Arrive in STYL.</div>
+    </div>
+  </div>
+
+  <main class="screen">
+    <section class="frame">
+      <header class="hero compact">
+        <div class="corner left"></div>
+        <div class="corner right"></div>
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>STYL</h1>
+        <p class="subbrand">BLACK CAR SERVICE</p>
+        <p class="tagline">Ride in Style. Arrive in STYL.</p>
+      </header>
+
+      <nav class="top-tabs">
+        <button class="tab-btn active" id="homeBtn" type="button"><span class="tab-icon">🏠</span><span class="tab-text">Home</span></button>
+        <button class="tab-btn" id="youtubeBtn" type="button"><span class="tab-icon">▶️</span><span class="tab-text">YouTube Lounge</span></button>
+        <button class="tab-btn" id="newsBtn" type="button"><span class="tab-icon">📰</span><span class="tab-text">Watch News</span></button>
+        <button class="tab-btn" id="sportsBtn" type="button"><span class="tab-icon">🏈</span><span class="tab-text">Watch Sports</span></button>
+        <button class="tab-btn" id="musicBtn" type="button"><span class="tab-icon">🎵</span><span class="tab-text">Play Music</span></button>
+        <button class="tab-btn" id="bookBtn" type="button"><span class="tab-icon">🚘</span><span class="tab-text">Book Next Ride</span></button>
+      </nav>
+
+      <section class="content">
+        <aside class="left-rail">
+          <div class="info-card">
+            <div class="info-title">STYL Smart Panel</div>
+            <div class="info-line">WiFi: <strong id="wifiName">STYL-Guest</strong></div>
+            <div class="info-line">Password: <strong id="wifiPassword">RideInSTYL</strong></div>
+            <div class="info-line">Chauffeur: <strong id="chauffeurName">Ayo</strong></div>
+            <div class="info-line">Vehicle: <strong id="vehicleName">Chevrolet Suburban</strong></div>
+          </div>
+
+          <div class="qr-panel">
+            <img src="qr_premium.png" alt="Booking QR code" class="qr-image" />
+            <button class="vip-btn" id="vipBtn" type="button"><span>✨ Join Our VIP</span><span class="vip-sub">Get exclusive discount offers</span></button>
+          </div>
+
+          <div class="control-card">
+            <button class="utility-btn" id="splitToggleBtn" type="button">Split Screen</button>
+          </div>
+        </aside>
+
+        <section class="main-panel">
+          <div class="panel-header">
+            <div class="panel-title-wrap">
+              <div class="panel-title" id="panelTitle">STYL Live Sync Home</div>
+              <div class="panel-subtitle" id="panelSubtitle">Swipe left or right to switch sections.</div>
+            </div>
+            <div class="panel-actions">
+              <button class="mini-btn" id="openExternalBtn" type="button">Open Full</button>
+            </div>
+          </div>
+
+          <div class="panel-body" id="panelBody">
+            <section id="homeView" class="view active">
+              <div class="home-screen">
+                <div class="smart-message">
+                  <div class="greeting-highlight entrance" id="greetingHighlight">Good afternoon, Guest</div>
+                  <div class="smart-message-copy scroll-text-wrapper">
+                    <span class="scroll-text" id="luxuryScrollText">Good afternoon Guest • Your STYL luxury experience is ready • Ayo is your chauffeur today • Enjoy the ride in comfort and style • Join our VIP to receive exclusive discount offers •</span>
+                  </div>
+                </div>
+
+                <div class="smart-top-row">
+                  <div class="smart-card">
+                    <div class="smart-label">Greeting</div>
+                    <div class="smart-greeting" id="greetingText">Good afternoon</div>
+                    <div class="smart-sub" id="greetingSub">Your STYL luxury experience is ready.</div>
+                  </div>
+                  <div class="smart-card">
+                    <div class="smart-label">Local Time</div>
+                    <div class="smart-time" id="clockTime">12:00</div>
+                    <div class="smart-sub" id="clockDate">Monday, January 1</div>
+                  </div>
+                  <div class="smart-card">
+                    <div class="smart-label">Weather</div>
+                    <div class="smart-weather-main"><span id="weatherTemp">--</span> <span id="weatherIcon">☀️</span></div>
+                    <div class="smart-sub" id="weatherText">Loading weather...</div>
+                  </div>
+                </div>
+
+                <div class="smart-status-grid">
+                  <div class="status-card">
+                    <div class="status-label">WiFi</div>
+                    <div class="status-value" id="wifiCardName">STYL-Guest</div>
+                    <div class="status-sub" id="wifiCardPass">RideInSTYL</div>
+                  </div>
+                  <div class="status-card">
+                    <div class="status-label">Chauffeur</div>
+                    <div class="status-value" id="driverCard">Ayo</div>
+                    <div class="status-sub">Professional private service</div>
+                  </div>
+                  <div class="status-card">
+                    <div class="status-label">Vehicle</div>
+                    <div class="status-value" id="vehicleCard">Chevrolet Suburban</div>
+                    <div class="status-sub">Luxury black car fleet</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="youtubeView" class="view">
+              <div class="embed-wrap"><iframe id="youtubeFrame" title="YouTube Lounge" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+            </section>
+
+            <section id="newsView" class="view">
+              <div class="embed-wrap"><iframe id="newsFrame" title="Watch News" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+            </section>
+
+            <section id="sportsView" class="view">
+              <div class="sports-pro">
+                <div class="sports-mode-bar">
+                  <button class="sports-mode-btn active" data-sports-mode="network" type="button">🏈 Sports Network</button>
+                  <button class="sports-mode-btn" data-sports-mode="talk" type="button">🎙 Sports Talk</button>
+                  <button class="sports-mode-btn" data-sports-mode="highlights" type="button">🔥 Highlights</button>
+                </div>
+                <div class="sports-panel">
+                  <div class="sports-title" id="sportsModeTitle">Sports Network</div>
+                  <div class="sports-copy" id="sportsModeCopy">YouTube-based sports stream setup for the best iframe compatibility.</div>
+                  <div class="embed-wrap sports-embed-wrap"><iframe id="sportsFrame" title="Watch Sports" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                  <div class="sports-actions"><button class="sports-open-btn" id="openSportsBtn" type="button">Open Sports Full</button></div>
+                </div>
+              </div>
+            </section>
+
+            <section id="musicView" class="view">
+              <div class="music-system">
+                <div class="music-mode-bar">
+                  <button class="music-mode-btn active" data-music-mode="executive" type="button">🎩 Executive</button>
+                  <button class="music-mode-btn" data-music-mode="vibe" type="button">🌍 Vibe</button>
+                  <button class="music-mode-btn" data-music-mode="party" type="button">🔥 Party</button>
+                </div>
+                <div class="music-panel">
+                  <div class="music-title" id="musicModeTitle">Executive Mode</div>
+                  <div class="music-copy" id="musicModeCopy">Smooth jazz, neo-soul, and refined lounge vibes for executive rides.</div>
+                  <div class="embed-wrap music-embed-wrap"><iframe id="musicFrame" title="Play Music" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                  <div class="music-actions"><button class="music-open-btn" id="openMusicBtn" type="button">Open Playlist</button></div>
+                </div>
+              </div>
+            </section>
+
+            <section id="vipView" class="view">
+              <div class="embed-wrap"><iframe id="vipFrame" title="Join Our VIP" allow="clipboard-write; web-share" allowfullscreen></iframe></div>
+            </section>
+
+            <section id="bookView" class="view">
+              <div class="embed-wrap"><iframe id="bookFrame" title="Book Next Ride" allow="clipboard-write; web-share" allowfullscreen></iframe></div>
+            </section>
+          </div>
+
+          <div class="split-panel hidden" id="splitPanel">
+            <div class="split-topbar">
+              <div class="split-title">Split Screen</div>
+              <button class="mini-btn" id="closeSplitBtn" type="button">Close Split</button>
+            </div>
+            <div class="split-grid">
+              <div class="split-cell"><iframe id="splitPrimaryFrame" title="Split Primary" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+              <div class="split-cell"><iframe id="splitSecondaryFrame" title="Split Secondary" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <script type="module" src="dashboard-firebase.js"></script>
+  <script>
+    setTimeout(function(){
+      var splash = document.getElementById("welcomeSplash");
+      if (splash) {
+        splash.classList.add("hide");
+        splash.classList.add("force-hide");
+        splash.style.display = "none";
+      }
+    }, 3200);
+  </script>
+</body>
+</html>
